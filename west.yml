@@ -4,7 +4,7 @@ manifest:
 
   self:
     path: app
-
+ 
   projects:
    # example for an "project" that is sourced from another repository and managed by west.
     - name: doxygen-awesome
